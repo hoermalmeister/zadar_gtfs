@@ -42,6 +42,10 @@ Days without a suitable snapshot (e.g. the first weekend after setup) have no se
 
 `/healthz` only checks that the server is running; `/status` reports data freshness and source errors.
 
+### Render
+
+The realtime server also runs on Render together with the Prishtina feed in one free service (`/zadar/trip_updates.pb`, …), see `render/` in [prishtina_gtfs](https://github.com/hoermalmeister/prishtina_gtfs#render-zadar--prishtina-in-one-service). After changing `realtime/` here, redeploy that service manually.
+
 ### What the realtime feed contains
 
 The source is SIRI StopMonitoring for the whole network (departures in the next ~45 minutes). Only some vehicles are actively tracked (`Monitored`), so:
